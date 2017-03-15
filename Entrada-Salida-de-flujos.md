@@ -22,8 +22,8 @@ C++ incluye las **bibliotecas de flujo estándar**, que permiten a los des arrol
 ##Encabezados de la biblioteca iostream
 La biblioteca iostream de C++ proporciona cientos de herramientas de E/S. Varios encabezados contienen porciones de la interfaz de la biblioteca. 
 
-La mayoria de los programas de C++ incluyen el encabezado <iostream>, el cual declara los servicios básicos requeridos para todas las operaciones de E/S de flujos. El encabezado iostream define los objetos cin, cout, cerr y clog, que corresponden al flujo de entrada estándar, el flujo de salida estándar, el flujo de error estándar sin buffer y el flujo de error estándar con buffer, respectivamente.
+La mayoria de los programas de C++ incluyen el encabezado \<iostream\>, el cual declara los servicios básicos requeridos para todas las operaciones de E/S de flujos. El encabezado iostream define los objetos cin, cout, cerr y clog, que corresponden al flujo de entrada estándar, el flujo de salida estándar, el flujo de error estándar sin buffer y el flujo de error estándar con buffer, respectivamente.
 
-El encabezado <iomanip> declara servicios útiles para realizar E/S con formato, con los denominados **manipuladores de flujos parametrizados**, tales como setw y setprecision.
+El encabezado \<iomanip\> declara servicios útiles para realizar E/S con formato, con los denominados **manipuladores de flujos parametrizados**, tales como setw y setprecision.
 
-El encabezado <fstream> declara servicios para el procesamiento de archivos.
+El encabezado \<fstream\> declara servicios para el procesamiento de archivos.
